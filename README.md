@@ -615,7 +615,7 @@ in the Software without restriction...
 ## 👥 Auteurs
 
 **Ahmed el mahdaoui**
-- GitHub: [@votre-username](https://github.com/ahmed-elmahdaoui)
+- GitHub: [@ahmed el mahdaoui](https://github.com/ahmed-elmahdaoui)
 - Email: ahmed.elmahdawi@usmba.ac.ma
 
 ## 🙏 Remerciements
